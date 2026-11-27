@@ -10,7 +10,7 @@ MarginShield™ and PennyShift™ answer it for owners who don't have a chain's 
 
 > Status: in private testing, by invitation only. Not yet open to the public.
 
-![Owner overview: what suppliers charged you this month and what needs your attention](showcase-overview.png)
+![Owner overview: what suppliers charged you this month and what needs your attention](images/showcase-overview-dark.png)
 
 ## Why this matters
 
@@ -26,6 +26,8 @@ Rising costs that nobody notices eat into thin margins. These products are built
 | --- | --- |
 | **MarginShield™** | "Are my suppliers charging me more, or charging me wrong?" |
 | **PennyShift™** | "Are my own prices right, and where can I make more money?" |
+
+![PennyShift: dollars a month at stake and a one-tap price suggestion](images/showcase-pennyshift-dark.png)
 
 ## What owners get
 
